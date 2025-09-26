@@ -1,0 +1,200 @@
+/* Global CSS for Climate Action Website */
+
+/* Colors:
+   - Primary Color: #38b871 (Green)
+   - Secondary Color: #43a047 (Dark Green)
+   - Background Color: #f0f7f4 (Light Greenish White)
+   - Accent Color: #66bb6a (Lighter Green)
+   - Text Color: #333 (Dark Gray)
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f0f7f4; /* Light greenish background */
+    color: #333; /* Dark gray text color */
+    line-height: 1.6;
+}
+
+/* Wrapper */
+.wrapper {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #38b871, #a4ffa8); /* Nature-inspired green gradient */
+    color: white;
+    padding: 0 20px;
+    height: 300px;
+    text-align: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 120px;
+    text-transform: uppercase;
+    flex-grow: 1;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+/* Logo */
+.logo {
+    max-width: 300px;
+    height: auto;
+    position: absolute;
+    top: 100px;
+    right: 20px;
+}
+
+/* Navigation Bar */
+nav {
+    background: #1b5e20; /* Dark green background */
+    padding: 10px 0;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background: #43a047; /* Dark green background for links */
+    border-radius: 5px;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    background: #66bb6a; /* Lighter green on hover */
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #abffaea8, #e9ffc5); /* Light green gradient */
+    padding: 40px;
+    text-align: center;
+}
+
+.hero h2 {
+    color: #2e7d32; /* Dark green for headings */
+    font-size: 30px;
+}
+
+.hero p {
+    color: #555; /* Light gray text for description */
+    font-size: 16px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.hero .btn {
+    background: #66bb6a; /* Lighter green for buttons */
+    color: white;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background: #43a047; /* Dark green on hover */
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(to right, #18bb61, #004d0488); /* Green gradient */
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Footer Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin: 8px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #a4ffa8; /* Soft green hover effect */
+}
+
+/* Social Media Icons */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #a4ffa8; /* Soft green hover effect */
+}
+
+/* Copyright */
+.footer-bottom {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    opacity: 0.7;
+}

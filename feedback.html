@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Feedback Form- Sahan Sandeepana</title>
+        <link rel="stylesheet" href="css/feedbackstyle.css"> <!-- Styles for this page -->
+        <link rel="stylesheet" href="css/global.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    </head>
+    <body class="feedback-body">
+        <!-- Header section with title and navigation menu -->
+    <!--header-->
+    <header >
+        <div class="wrapper">
+            <h1>EcoSphere</h1>
+            <img src="images/logo.png" alt="Climate Action Logo" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site Map</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="editor.html">Page Editor</a></li>
+                    <li><a href="validation.html">Validation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <h2 class="form-title">Feedback Form</h2>
+        
+
+        <form class="feedback-form" method="POST" action="/submit-feedback" enctype="multipart/form-data">
+            
+            <!-- Personal Details Section -->
+            <fieldset class="personal-section">
+                <legend class="legend-personal">Personal Details</legend>
+
+                <div class="name-box">
+                    <label for="name" class="label-name">Full Name</label>
+                    <input type="text" id="name" name="name" class="input-name" placeholder="Enter Full Name Here" required maxlength="100">
+                </div>
+
+                <div class="email-box">
+                    <label for="email" class="label-email">Email Address</label>
+                    <input type="email" id="email" name="email" class="input-email" placeholder="Enter Email Here" required maxlength="100">
+                </div>
+
+                <div class="phone-box">
+                    <label for="phone" class="label-phone">Telephone</label>
+                    <input type="tel" id="phone" name="phone" class="input-phone" placeholder="Enter Your Telephone Here" required pattern="[0-9]{10,15}" maxlength="15" title="Enter a valid phone number (10-15 digits).">
+                </div>
+            </fieldset>
+
+            <!-- Website Feedback Section -->
+            <fieldset class="website-section">
+                <legend class="legend-website">Website Feedback</legend>
+
+                <!-- Question about helpfulness of the website -->
+                <p class="question-feedback">Does our website help you understand the importance of climate action and how different initiatives contribute to a sustainable future?</p>
+                <div class="radio-options">
+                    <input type="radio" id="helpful-yes" name="helpful" value="yes"> Yes
+                    <input type="radio" id="helpful-no" name="helpful" value="no"> No
+                </div>
+
+                <!-- Question about which climate action areas should be prioritized -->
+                <p class="question-ca">Which of the following climate action areas should be prioritized?</p>
+                <div class="ca-selection">
+                    <label for="prioritized-ca" class="label-ca">Select Climate Action Area(s)</label>
+                    <select id="prioritized-ca" name="prioritized-ca" class="input-ca" multiple size="3">
+                        <option value="CA1">Clean Energy</option>
+                        <option value="CA2">Sustainable Living</option>
+                        <option value="CA3">Green Cities</option>
+                        <option value="CA4">Climate Resilience</option>
+                    </select>
+                </div>
+
+                <!-- Textarea for user actions to contribute to climate action -->
+                <p class="question-actions">What eco-friendly habits or actions do you personally follow, or would recommend, to fight climate change?</p>
+                <textarea id="individual-actions" name="individual-actions" rows="4" class="input-actions" placeholder="Your suggestions for climate action"></textarea>
+            </fieldset>
+
+            <!-- Bug/Error Reporting Section -->
+            <fieldset class="bug-section">
+                <legend class="legend-bugs">Bug/Error Feedback</legend>
+
+                <!-- Question about errors or bugs on the website -->
+                <p class="question-bugs">Did you experience any technical issues while using our website? (e.g., broken links, slow loading, missing content)</p>
+                <div class="radio-options">
+                    <input type="radio" id="bug-yes" name="bug" value="yes"> Yes
+                    <input type="radio" id="bug-no" name="bug" value="no"> No
+                </div>
+
+                <!-- Section for uploading a screenshot if bugs are found -->
+                <div class="upload-section">
+                    <p class="question-upload">If "Yes" Upload a Screenshot (for Errors/Bugs)</p>
+                    <div class="file-box">
+                        <input type="file" id="file-upload" name="file-upload" accept="image/*">
+                        <small class="file-note">(Optional: Only .jpg, .png, .jpeg allowed)</small>
+                    </div>
+                </div>
+
+                <!-- Input for the date and time of when the error occurred -->
+                <div class="datetime-section">
+                    <label for="error-datetime" class="label-datetime">When did the error occur?</label>
+                    <input type="datetime-local" id="error-datetime" name="error-datetime" class="input-datetime">
+                </div>
+            </fieldset>
+
+            <!-- Update Preferences Section -->
+            <fieldset class="update-section">
+                <legend class="legend-updates">Update Preferences</legend>
+
+                <!-- Question about receiving future updates -->
+                <p class="question-updates">Would you like to receive future updates?</p>
+                <div class="update-options">
+                    <label for="updates" class="label-updates">Choose Update Method</label>
+                    <select id="updates" name="updates" class="input-updates">
+                        <option value="email">Yes - via Email</option>
+                        <option value="sms">Yes - via SMS</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- Rating Section -->
+            <fieldset class="rating-section">
+                <legend class="legend-rating">Rating</legend>
+
+                <!-- Question to rate the understanding of climate action -->
+                <p class="question-rating">On a scale of 1-5, how well do you understand climate action and its impact?</p>
+                <div class="rating-box">
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                </div>
+            </fieldset>
+
+            <!-- Submit Button -->
+            <div class="submit-box">
+                <button type="submit" class="btn-submit">Submit Feedback</button>
+            </div>
+
+        </form>
+        <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <!-- About -->
+            <div class="footer-column">
+                <h2 class="footer-logo">EcoSphere</h2>
+                <p>Taking steps towards a greener planet.</p>
+            </div>
+  
+            <!-- Quick Links -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="goals.html">Goals</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+  
+            <!-- Social Media -->
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+  
+        <div class="footer-bottom">
+            <p>&copy; 2025 EcoSphere. All rights reserved.</p>
+        </div>
+      </footer>  
+    </body>
+</html>
+
+
+

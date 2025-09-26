@@ -1,0 +1,324 @@
+/* profile.css */
+/* General Layout */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  margin: 0;
+}
+body, .container {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* Main container style */
+.cv-container {
+  margin: auto;
+  display: flex;
+  width: 950px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 30%;
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Round avatar image */
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.quote {
+  font-style: italic;
+  font-size: 14px;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.info p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+hr {
+  border: 0.5px solid #ddd;
+  width: 100%;
+  margin: 20px 0;
+}
+
+/* Skill Section */
+.skill {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.skill p {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+.bar {
+  width: 80%;
+  margin: 0 auto;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 10px;
+  background: #1abc9c;
+}
+
+/* Main Content */
+.main-content {
+  width: 70%;
+  padding: 30px;
+}
+
+section {
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  border-bottom: 3px solid #1abc9c;
+  padding-bottom: 5px;
+  display: inline-block;
+}
+
+ul {
+  padding-left: 20px;
+  list-style: none;
+}
+
+.icon img {
+  width: 40px;
+  height: auto;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+ul li::before {
+  content: "✔";
+  color: #1abc9c;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.no-marker::before {
+    content: "";
+}
+
+/* Landscape Layout Additions */
+.landscape-container {
+  display: grid;
+  grid-template-columns: 300px 1fr 300px;
+  gap: 30px;
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.left-panel .sidebar {
+  background: #2c3e50;
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+  height: fit-content;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Calendar setting */
+.center-panel {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+.right-panel {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #eee;
+}
+
+/* Avatar Size Correction */
+.avatar {
+  width: 120px !important;
+  height: 120px !important;
+}
+
+
+.availability-btn,
+.calendar-popup {
+  display: none !important;
+}
+
+section.icon {
+  position: relative;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .landscape-container {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  
+  .left-panel, .right-panel {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cv-container {
+    flex-direction: column;
+    width: 100%;
+  }
+  .sidebar,
+  .main-content {
+    width: 100%;
+  }
+}
+
+/* Availability Button Styles */
+.availability-container {
+    position: relative;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.check-availability {
+    background: #1abc9c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Button effects */
+.check-availability:hover {
+    background: #16a085;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.calendar-popup-new {
+    display: none;
+    position: absolute;
+    bottom: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    padding: 5px;
+    background: white;
+}
+
+.availability-container:hover .calendar-popup-new {
+    display: block;
+}
+
+.calendar-popup-new img {
+    width: 280px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Contact Me Form Styles */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Interests Section Styles */
+.interests-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.interest-item {
+    text-align: center;
+    flex: 1;
+}
+
+.interest-item img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 8px;
+    transition: transform 0.3s ease;
+}
+
+.interest-item p {
+    font-size: 14px;
+    color: #2c3e50;
+    font-weight: 500;
+    margin: 0;
+}
+
+.interest-item:hover img {
+    transform: scale(1.1);
+}

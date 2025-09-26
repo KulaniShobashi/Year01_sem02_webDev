@@ -1,0 +1,102 @@
+/* Main body styling for the team page */
+body.team-page {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e0f2e9; /* Light green for climate theme */
+    text-align: center;
+}
+
+/* Header section styling */
+/* Header section styling */
+.team-header {
+    background-color: #2c6e49; /* Dark green for contrast */
+    color: white;
+    padding: 10px 0;
+    border-bottom: 5px solid #b7e4c7; /* Add border for separation */
+    font-size: 50px;
+
+}
+
+/* Main team section styling */
+.team-main {
+    padding: 40px 20px;
+}
+
+/* Flex container for team members */
+.team-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Grid layout for team members */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Styling for individual team member cards */
+.team-member {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+    border: 1px solid #b7e4c7;
+}
+
+/* Hover effect for team member cards */
+.team-member:hover {
+    transform: scale(1.05);
+    background-color: #b7e4c7;
+}
+
+/* Thumbnail image styling */
+.team-thumbnail {
+    width: 100%;
+    border-radius: 10px;
+    max-width: 150px;
+    object-fit: cover;
+}
+
+/* Team member details section */
+.team-details {
+    margin-top: 10px;
+}
+
+/* Styling for team member names */
+.team-name {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #2c6e49;
+    text-transform: uppercase;
+}
+
+/* Footer section styling */
+.team-footer {
+    background-color: #2c6e49;
+    color: white;
+    padding: 15px 0;
+    margin-top: 40px;
+    border-top: 5px solid #b7e4c7;
+}
+
+/* Footer link styling */
+.footer-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Hover effect for footer links */
+.footer-link:hover {
+    text-decoration: underline;
+}

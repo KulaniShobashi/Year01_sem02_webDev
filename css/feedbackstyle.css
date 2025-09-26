@@ -1,0 +1,182 @@
+/* General feedback body styling */
+body.feedback-body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e0f2e9; /* Light green for climate theme */
+    text-align: center;
+}
+
+/* Form title styling */
+.form-title {
+    color: white;
+    background-color: #2c6e49; /* Dark green for contrast */
+    padding: 10px 0;
+    border-bottom: 5px solid #b7e4c7; /* Add border for separation */
+    font-size: 50px;
+}
+
+/* Feedback form styling */
+.feedback-form {
+    max-width: 800px; /* Max width for the form */
+    margin: 20px auto; /* Centering the form */
+    background-color: #fff; /* White background for the form */
+    padding: 30px;
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+    border: 2px solid #4CAF50; /* Green border around the form */
+}
+
+/* Input and label styling */
+.name-box,
+.email-box,
+.phone-box,
+.ca-selection,
+.upload-section,
+.datetime-section,
+.update-options,
+.submit-box {
+    margin-bottom: 15px; /* Space between form elements */
+}
+
+/* Label text styling */
+.label-name,
+.label-email,
+.label-phone,
+.label-ca,
+.label-datetime,
+.label-updates {
+    font-weight: bold; /* Bold text for labels */
+    color: #2c6b2f; /* Dark green for label text */
+    margin-bottom: 5px; /* Space below labels */
+    display: block; /* Making labels block elements */
+}
+
+/* Input fields styling */
+.input-name,
+.input-email,
+.input-phone,
+.input-ca,
+.input-actions,
+.input-datetime,
+.input-updates {
+    width: 100%; /* Full width input fields */
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #4CAF50; /* Green border for inputs */
+    border-radius: 4px; /* Rounded input corners */
+    background-color: #f4f9f4; /* Light green input background */
+}
+
+/* Resizable action input */
+.input-actions {
+    resize: vertical; /* Allow resizing of action input */
+}
+
+/* Radio button styling */
+.radio-options {
+    margin-top: 10px; /* Space above radio buttons */
+}
+
+/* Rating stars styling */
+.rating-box {
+    display: flex;
+    justify-content: center; /* Center the stars */
+    gap: 5px; /* Space between stars */
+}
+
+/* Star hover effect */
+.star {
+    font-size: 24px; /* Star size */
+    cursor: pointer; /* Pointer cursor on hover */
+    padding: 5px;
+    color: #4CAF50; /* Green color for stars */
+}
+
+.star:hover,
+.star:hover  .star {
+    color: gold; /* Change color to gold on hover */
+}
+
+/* Button styling */
+.btn-submit {
+    background-color: #4CAF50; /* Green button background */
+    color: white; /* White text on button */
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer; /* Pointer cursor on hover */
+    border-radius: 4px; /* Rounded button corners */
+    width: 100%; /* Full width button */
+}
+
+/* Button hover effect */
+.btn-submit:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+/* Fieldset and legend styling */
+.personal-section,
+.website-section,
+.bug-section,
+.update-section,
+.rating-section {
+    border: 2px solid #4CAF50; /* Green border around sections */
+    padding: 20px;
+    margin-bottom: 20px; /* Space between sections */
+}
+
+/* Legend text styling */
+.legend-personal,
+.legend-website,
+.legend-bugs,
+.legend-updates,
+.legend-rating {
+    font-size: 19.2px; /*  Font size for legend */
+    color: #4CAF50; /* Green text for legend */
+    padding: 0 10px;
+}
+
+/* File upload text styling */
+.file-note {
+    font-size: 12px; /* Small font for file note */
+    color: #888; /* Gray color for the note */
+}
+
+/* Style for invalid input fields */
+input:invalid {
+    border: 2px solid red; /* Red border for invalid input fields */
+    background-color: #fdd; /* Light red background for invalid fields */
+}
+
+/* Style for placeholder text when the field is invalid */
+input:invalid::placeholder {
+    color: red; /* Red placeholder text for invalid fields */
+}
+
+/* Tooltip for validation message */
+input:invalid[title] {
+    position: relative; /* To position the tooltip relative to the input */
+}
+
+input:invalid[title]::after {
+    content: attr(title); /* Display the tooltip with the message from the title attribute */
+    position: absolute;
+    top: -25px; /* Place the tooltip above the input */
+    left: 0;
+    background-color: #f8d7da; /* Light red background for the error message */
+    color: #721c24; /* Dark red color for the text */
+    border: 1px solid #f5c6cb; /* Light border around the tooltip */
+    padding: 5px;
+    font-size: 14px; /* Font size for the error message */
+    border-radius: 4px; /* Rounded corners */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Slight shadow for the tooltip */
+    z-index: 100; /* Ensure the tooltip appears on top */
+    display: block; /* Make sure the tooltip is visible */
+}
+
+/* Optional: Hover effect for stars */
+.star:hover {
+    color: orange; /* Color of the stars on hover */
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Sitemap - EcoSphere</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/sitemap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="wrapper">
+            <h1>EcoSphere</h1>
+            <img src="images/logo.png" alt="Climate Action Logo" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Splash</a></li>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Site Map</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="editor.html">Page Editor</a></li>
+                    <li><a href="validation.html">Validation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sitemap Visualization Section -->
+    <main class="wrapper">
+        <div class="sitemap-container">
+            <h1>Visual Sitemap</h1>
+            <div class="sitemap">
+                <!-- Entry Point: Splash Page -->
+                <a href="splash.html" class="node home">Splash</a>
+                <div class="line"></div>
+
+                <!-- Central Hub: Home Page -->
+                <div class="node home">Home</div>
+                <div class="line"></div>
+
+                <!-- Primary Section Links -->
+                <div class="row">
+                    <a href="volunteer.html" class="node">Volunteer</a>
+                    <a href="table.html" class="node">Table</a>
+                    <a href="profile.html" class="node">Profile</a>
+                    <a href="feedback.html" class="node">Feedback</a>
+                    <!-- Validation Parent Node -->
+                    <div class="node content">Validation</div>
+                    <a href="sitemap.html" class="node">Site map</a>
+                    <!-- Page Editor Parent Node -->
+                    <div class="node">Page Editor</div>
+                    <a href="team.html" class="node">Team</a>
+                    <!-- Content Parent Node -->
+                    <div class="node content">Content</div>
+                </div>
+
+                <!-- Validation Sub-Nodes: Links to individual student validation pages -->
+                <div class="validation-container">
+                    <div class="line"></div>
+                    <div class="vertical-nodes">
+                        <a href="validation_ST1.html" class="sub-node">Student 1</a>
+                        <a href="validation_ST2.html" class="sub-node">Student 2</a>
+                        <a href="validation_ST3.html" class="sub-node">Student 3</a>
+                        <a href="validation_ST4.html" class="sub-node">Student 4</a>
+                    </div>
+                </div>
+
+                <!-- Page Editor Sub-Nodes: Links to editor pages -->
+                <div class="page-container">
+                    <div class="line"></div>
+                    <div class="vertical-nodes">
+                        <a href="pageEditor_ST1.html" class="sub-node">Page 1</a>
+                        <a href="pageEditor_ST2.html" class="sub-node">Page 2</a>
+                        <a href="pageEditor_ST3.html" class="sub-node">Page 3</a>
+                        <a href="pageEditor_ST4.html" class="sub-node">Page 4</a>
+                    </div>
+                </div>
+
+                <!-- Content Sub-Nodes: Links to content pages -->
+                <div class="content-container">
+                    <div class="line"></div>
+                    <div class="vertical-nodes">
+                        <a href="contentpage_ST1.html" class="sub-node">Content 1</a>
+                        <a href="contentpage_ST2.html" class="sub-node">Content 2</a>
+                        <a href="contentpage_ST3.html" class="sub-node">Content 3</a>
+                        <a href="contentpage_ST4.html" class="sub-node">Content 4</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section: Contains site info and secondary links -->
+    <footer>
+        <div class="footer-container">
+            <!-- Branding Column -->
+            <div class="footer-column">
+                <h2 class="footer-logo">EcoSphere</h2>
+                <p>Taking steps towards a greener planet.</p>
+            </div>
+            <!-- Quick Links Column -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="goals.html">Goals</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Social Media Column -->
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright Notice -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 EcoSphere. All rights reserved. | <a href="editor.html">Editor</a></p>
+        </div>
+    </footer>
+</body>
+</html>

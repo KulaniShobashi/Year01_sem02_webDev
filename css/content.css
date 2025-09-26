@@ -1,0 +1,137 @@
+/* General body styling */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Container for main content and sidebar */
+.container {
+    display: flex;
+    flex-direction: row-reverse; /* Sidebar on the left, main content on the right */
+    max-width: 1200px; /* Maximum width for the container */
+    margin: 0 auto; 
+    padding: 20px; 
+    background-color: #a3f0a78e; 
+}
+
+/* Specific styling for images with ID 'tit4' */
+#tit4 {
+    max-width: 500px; /
+    margin: auto; 
+    display: flex;
+    max-height: 500px; 
+}
+
+/* Specific styling for images with ID 'tit3' */
+#tit3 {
+    max-width: 1000px; 
+    margin: auto; 
+    display: flex;
+    max-height: 1000px; /
+}
+
+/* Main content area */
+main {
+    flex: 3; /* Take up 3 parts of the available space */
+}
+
+/* Sidebar */
+aside {
+    flex: 1; /* Takes up 1 part of the available space */
+    background-color: white; 
+    padding: 15px; /* Padding inside the sidebar */
+    border: 1px solid #ddd; /* border  color */
+    margin-right: 20px; 
+}
+
+/* Styling for main content */
+section {
+    margin-bottom: 20px; 
+    padding: 15px; 
+    border: 1px solid #ddd; 
+    background-color: #fafafa; 
+}
+
+/* Styling for reference lists */
+.ref li {
+    list-style: none; /* Remove bullet points */
+    padding-bottom: 9px; 
+}
+
+aside a {
+    text-decoration: none; /* Remove underline from links */
+}
+
+aside li {
+    padding-bottom: 4px; /* Space between list items */
+}
+
+/* student section */
+.stud {
+    text-align: center; 
+    line-height: 0; /* Remove extra space around text */
+    background-color: #66bb6a; 
+    color: white; 
+    margin-top: 8px; 
+}
+
+/* Go top button */
+.top {
+    position: fixed; 
+    bottom: 5%; 
+    right: 5%; 
+}
+
+/* Go top link */
+.top a {
+    padding: 10px 20px; /* Padding inside the button */
+    background-color: #007bff; 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 20px; /* Rounded corners */
+    font-size: 12px; 
+    font-weight: bold; 
+}
+
+/* Hover effect for the Go top link */
+.top a:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Shadow effect on hover */
+}
+
+/* Styling for images */
+img {
+    width: 90%; 
+}
+
+/* Sidebar navigation */
+.top-level {
+    text-align: left; /* Left-align text */
+    padding-left: 20px; 
+    margin: 0 auto; 
+}
+
+/* nested lists in the sidebar */
+.top-level ul {
+    padding-left: 15px; /* Indent nested lists */
+}
+
+/* list items in the sidebar */
+.top-level li {
+    list-style: none; /* Remove bullet points */
+    margin: 10px 0; 
+}
+
+/* links in the sidebar */
+.top-level a {
+    color: #2e7d32; 
+    text-decoration: none; 
+    font-size: 16px; 
+}
+
+/* Hover effect for sidebar links */
+.top-level a:hover {
+    color: #66bb6a; /* Lighter green on hover */
+}

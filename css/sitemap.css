@@ -1,0 +1,122 @@
+/* General styles */
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #e5dff5;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  
+}
+
+h1 {
+  color: #000;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Sitemap Container */
+.sitemap-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 600px;
+  padding: 20px;
+  margin: auto;
+}
+
+/* Sitemap Structure */
+.sitemap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Connection Lines */
+.line {
+  height: 40px;
+  width: 2px;
+  background-color: #a385e0;
+  margin: 10px 0;
+}
+
+/* Nodes */
+.node,
+.sub-node {
+  background-color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  display: inline-block;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+  transition: all 0.3s ease;
+  text-align: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+/* Home Node */
+.home {
+  background-color: #a385e0;
+  color: white;
+  padding: 14px 30px !important;
+}
+
+
+/* Child Nodes */
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Sub-Nodes */
+.sub-node {
+  background-color: #74ff7b;
+}
+
+/* Hover Effects */
+.node:hover,
+.sub-node:hover {
+  background-color: #f1a146;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Vertical Alignment */
+.vertical-nodes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+/* Team Section */
+.validation-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -10px;
+}
+
+/* Page editor Section */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -390px;
+  margin-left: 47%;
+}
+/* Content Section */
+.content-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -390px;
+  margin-left: 90%;
+}

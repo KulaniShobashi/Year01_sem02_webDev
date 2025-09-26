@@ -1,0 +1,278 @@
+/*body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #b9a6a6;
+    color: #333;
+  }*/
+  main{
+    max-width: 1900px;
+    margin: 0 auto;
+    padding: 1rem;
+  }
+  .volunteer-info{
+    margin-bottom:32px;
+  }
+
+  .container{
+   /* display:flex;
+    justify-content: space-between;
+    align-items: right;
+    margin-bottom: 1rem;*/
+    position:relative;
+    padding-top: 120px;
+  }
+  .container h2{
+    position: absolute;  
+    top: 20px;
+    left: 50px;
+    margin: 0;
+    font-size: 50px;
+    color: #1b5e20;;
+  }
+  /* Scrollable Information Section */
+
+  .sections{
+  font-size: 20px;    
+  padding: 0.25rem;
+  cursor: pointer;
+  }
+  .scrollable-cards {
+    display: flex;
+    overflow-x: scroll;
+    gap: 1rem;
+    padding: 0.5rem;
+    
+    
+  }
+
+  .cards {
+    
+    width: 360px;
+    height: 500px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    flex: 0 0 auto;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .content-of-cards {
+    padding: 1rem;
+  }
+
+  .content-of-cards h3 {
+    margin-top:0;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+  }
+  .content-of-cards p{
+    margin: 0.5rem 0;
+    line-height: 1.4;
+  }
+  .btn1{
+    background-color:#24bc57 ;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+  }
+  .btn2 {
+    background: #3498db;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+  }
+  .Clicks{
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+  .btn1:hover {
+    background: #2bac56;
+    transform: scale(1.05);
+  }
+  .btn2:hover{
+    background: #2980b9;
+    transform: scale(1.05);
+  }
+
+ 
+
+  /* User Ratings and Reviews Section */
+  .ratings-section {
+    margin-bottom: 2rem;
+  }
+  
+  .overall-rating {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  
+  .overall-rating .main-rating {
+    margin: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+  }
+  
+  .rating-summary .Subtitles {
+    font-size: 1rem;
+    color: #666;
+  }
+  
+  /* Reviews Container */
+  .reviews {
+    display: flex;
+    flex-wrap: wrap; /* or row if you prefer */
+    gap: 1rem;
+    justify-content: center;
+  }
+  
+  .review-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    width: 280px; /* Adjust as needed */
+  }
+  
+  .review-card h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .review-card p {
+    margin: 0.5rem 0;
+    line-height: 1.4;
+  }
+  
+  .review-card .seemore {
+    color: #3498db;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  .review-card .seemore:hover {
+    text-decoration: underline;
+  }
+  
+  .review-card .reviewer {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: #555;
+  }
+  /* Feedback Form */
+  .feedback-section {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+  }
+  
+  .feedback-section h3 {
+    margin-top: 0;
+  }
+  
+  .feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .feedback-form textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 0.5rem;
+    resize: vertical;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .emoji-rating {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  
+  .checked{
+    color: orange;
+  }
+
+  .buttons {
+    display: flex;
+    gap: 10px;
+    margin-top:auto;
+    align-self: flex-start;
+  }
+  
+  .submit {
+    background: #2ecc71;
+    color:white;
+    border: 2px solid ;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  
+  }
+
+  .cancel {
+    background: #7f8788;
+    color:white;
+    border: 2px solid ;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  
+  }
+  .submit:hover {
+    background: white;
+    color:#208349 ;
+    border: 2px solid#208349 ;
+    
+  }
+  
+ 
+  .cancel:hover {
+    background: white;
+    color: #7f8788;
+    border: 2px solid #7f8788 ;
+  }
+  
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background: #fff;
+    border-top: 1px solid #ddd;
+  }
+  
+  footer a {
+    color: #3498db;
+    text-decoration: none;
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }

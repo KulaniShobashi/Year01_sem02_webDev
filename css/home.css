@@ -1,0 +1,385 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+
+}
+
+/* Body */
+body {
+    background-color: #f0f7f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Wrapper */
+.wrapper {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #38b871, #a4ffa8); /* Nature-inspired green gradient */
+    color: white;
+    padding: 0 20px; 
+    height: 300px;  
+    text-align: center;
+    position: relative;
+    display: flex;
+    align-items: center;  /* Center the content vertically */
+    justify-content: center;  /* Center the content horizontally */
+    flex-direction: row; /* Horizontal layout */
+}
+
+
+header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 120px;
+    text-transform: uppercase;
+    flex-grow: 1;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+/* Logo */
+.logo {
+    max-width: 300px;
+    height: auto;
+    position: absolute;
+    top: 100px;
+    right: 20px;
+}
+
+/* Navigation Bar */
+nav {
+    background: #1b5e20; /* Dark green background */
+    padding: 10px 0;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background: #43a047; /* Dark green background for links */
+    border-radius: 5px;
+    transition: 0.3s;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+}
+
+
+
+
+.content p {
+    font-family: 'Roboto', sans-serif; /* Roboto font for paragraphs */
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    padding: 10px;
+}
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #abffaea8, #e9ffc5);
+    padding: 40px;
+    text-align: center;
+}
+
+.hero h2 {
+    color: #2e7d32;
+    font-size: 30px;
+}
+
+.hero p {
+    color: #555;
+    font-size: 16px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.hero .btn {
+    background: #66bb6a;
+    color: white;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background: #43a047;
+}
+
+
+
+/* About Section */
+.about {
+    background: 
+        linear-gradient(to top, rgba(242, 255, 222, 0.9), rgba(255, 255, 255, 0.9)),
+        linear-gradient(to right, #1ca873, #66bb6a),
+        url('images/about.jpg'),
+        rgba(244, 249, 244, 0.8);
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+}
+
+.about h2 {
+    color: #2e7d32; /* Dark green for a sense of nature */
+    font-size: 40px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* Create a subtle underline effect for the heading */
+.about h2::after {
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 3px;
+    background: #66bb6a;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.intro-text {
+    font-size: 18px;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.about-item {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for about items */
+.about-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.about-item h3 {
+    color: #2e7d32;
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.about-item p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+}
+
+
+
+
+/* Goal Cards */
+.goal-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.goal-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    width: 1000%;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.goal-card img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.goal-card h3 {
+    color: #2e7d32;
+    margin: 10px 0;
+}
+
+.goal-card p {
+    color: #555;
+    font-size: 14px;
+}
+
+.goal-card:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(to right, #18bb61, #004d0488);
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #43a047;
+    color: white;
+    font-size: 18px;
+}
+
+td {
+    background-color: #f9f9f9;
+    font-size: 16px;
+}
+
+td img {
+    width: 300px;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Links */
+a {
+    color: #43a047;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #66bb6a;
+}
+
+
+
+/* Footer Columns */
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Footer Logo */
+.footer-logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Quick Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin: 8px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #a4ffa8; /* Soft green hover effect */
+}
+
+/* Social Media Icons */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #a4ffa8;
+}
+
+/* Copyright */
+.footer-bottom {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    opacity: 0.7;
+}

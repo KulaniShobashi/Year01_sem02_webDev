@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Splash Screen</title>
+  <!-- Redirect to Home Page after 4 seconds -->
+  <meta http-equiv="refresh" content="4; url=index.html">
+  <!-- External CSS link -->
+  <link rel="stylesheet" href="css/stylescreen1.css">
+  
+   
+</head>
+<body>
+  <!-- Image Slider -->
+  <div class="slider">
+    <img src="images/image1.jpg" alt="Image 1" class="active">
+    <img src="images/image2.jpg" alt="Image 2">
+    <img src="images/image3.jpg" alt="Image 3">
+    <img src="images/image4.jpg" alt="Image 3">
+  </div>
+
+  <!-- Overlay to darken the background image -->
+  <div class="overlay"></div>
+
+  <!-- Content -->
+  <div class="content">
+    <h1>Climate Action</h1>
+    <p class="mission">"Our mission is to empower individuals, communities,and  organizations <br> to take meaningful climate action by fostering awareness,<br>innovation, and collaboration, ensuring a sustainable<br>and resilient future for generations to come."</p>
+    <h3 class="members">Group Members</h3>
+    <p class="membersname">Kulani Tennakoon<br>Dinuka Viduranga<br>Sahan Sandeepa<br>Rasith Bandara</p>
+    <!-- Animated Loader -->
+    <div class="loader"></div>
+  </div>
+
+  <script>
+    // JavaScript for Auto-Sliding Images
+    document.addEventListener("DOMContentLoaded", () => {
+      const images = document.querySelectorAll('.slider img');
+      let currentIndex = 0;
+
+      function showNextImage() {
+        images[currentIndex].classList.remove('active');
+        currentIndex = (currentIndex + 1) % images.length;
+        images[currentIndex].classList.add('active');
+      }
+
+      setInterval(showNextImage, 1000);
+    });
+  </script>
+</body>
+</html>
